@@ -1,0 +1,18 @@
+{
+  "editor.suggestOnTriggerCharacters": false,
+  "editor.quickSuggestions": {
+    "comments": "off",
+    "strings": "off",
+    "other": "off"
+  },
+  "editor.parameterHints.enabled": false,
+  "editor.signatureHelp.enabled": false,
+  "editor.hover": false,
+  "editor.inlineSuggest.enabled": false,
+
+  "C_Cpp.autocompleteAddParentheses": false,
+  "C_Cpp.intelliSenseEngine": "Disabled",
+  "files.associations": {
+    "iostream": "cpp"
+  }
+}
